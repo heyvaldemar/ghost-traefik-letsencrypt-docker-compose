@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`ghost:6.82.0` was rebuilt upstream**; the pin moved from `sha256:c4f0b76ce67a…` to `sha256:3a375b8c9d6e…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.9.37] - 2026-12-09
 
